@@ -1,0 +1,10 @@
+.env
+.dev.vars
+*.key
+*API_KEY*
+node_modules/
+.wrangler/
+__pycache__/
+.claude/settings.local.json
+.streamlit/secrets.toml
+streamlit_app/.streamlit/secrets.toml

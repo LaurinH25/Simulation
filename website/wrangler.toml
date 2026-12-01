@@ -1,0 +1,17 @@
+name = "ai-interview-simulator"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash"
+# Tried in order when the main model is overloaded; names the key can't use are skipped.
+# (Tested 2026-12-01: 3.8-flash was overloaded all afternoon; 3-flash and 2.5-flash are not available.)
+GEMINI_FALLBACK_MODELS = "gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.8-flash-lite,gemini-flash-latest,gemini-flash-lite-latest"
+
+# The API key is a secret, never put it here:
+#   npx wrangler secret put GEMINI_API_KEY
