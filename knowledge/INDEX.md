@@ -8,7 +8,7 @@ The knowledge base has two layers:
 - **`transcripts/`** — the full original transcripts. Use them to **check a detail** that the
   summary does not settle (search them; don't read the long Karpathy one in full).
 - Files starting with **`A`** are the Anthropic Academy course "AI Capabilities and Limitations"
-  (YouTube playlist PLB69BOmBztIs0bGPJ7rCxv3a1zoNbaj-3). See `anthropic-academy/README.md` for status.
+  (YouTube playlist PLB69BOmBztIs0bGPJ7rCxv3a1zoNbaj-3). See `anthropic-academy/README.md` for the lesson list.
 
 Levels: **B** = basic (definitions), **I** = intermediate (how it works / compare),
 **A** = advanced (apply to a business case, trade-offs).
@@ -47,6 +47,10 @@ Levels: **B** = basic (definitions), **I** = intermediate (how it works / compar
 | `A3-anthropic-how-ai-gets-its-character.md` | Pre-training (document completer) vs fine-tuning (assistant); sycophancy, verbosity, overcaution, loose confidence calibration | B, I, A |
 | `A4-anthropic-next-token-prediction.md` | Autocomplete not search; well-worn vs thin paths; where fabrication concentrates; how to verify | B, I, A |
 | `A5-anthropic-knowledge.md` | Knowledge cutoff, staleness, uneven coverage, inherited bias, source amnesia; search/MCP/tools as fixes | B, I, A |
+| `A6-anthropic-working-memory.md` | Context window as fixed workspace; silent drop-off, resets between sessions, "cliff", lost in the middle; how to structure long work | B, I, A |
+| `A7-anthropic-steerability.md` | Following instructions vs understanding; letter over spirit, reasoning drift, prompt injection; goals and checkpoints | B, I, A |
+| `A8-anthropic-when-properties-collide.md` | Failures as two properties meeting: fabricated citation, ignored constraints; diagnose before fixing | I, A |
+| `A9-anthropic-next-steps.md` | Four properties mapped to the 4 Ds; calibrated trust as a habit with four checks | I, A |
 
 Each summary ends with **"Likely exam questions"** — use them as inspiration, but vary the wording.
 

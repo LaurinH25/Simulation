@@ -50,8 +50,13 @@ def _sections(md):
     return out
 
 
-@st.cache_data
 def load_topics():
+    # Part of the cache key, so new or edited summaries show up without restarting the app.
+    return _load_topics(tuple((p.name, p.stat().st_mtime_ns) for p in sorted(SUMMARIES.glob("*.md"))))
+
+
+@st.cache_data(max_entries=1)
+def _load_topics(version):
     """One topic per video summary; the Karpathy summary is split into one topic per section."""
     topics = []
     for path in sorted(SUMMARIES.glob("*.md")):
